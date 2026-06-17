@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_encounter_flatfile",
+  "source_file": "Quiz6code.sas",
+  "source_blob_sha": "99413252642b0873d3b9c194e282530552364e85",
+  "source_commit": "8afa4800496f8718a003efe78cca9d3ff8217884",
+  "tier": "mock_data",
+  "notes": "Patient-encounter flat-filing pipeline from Quiz6code.sas: PROC SORT NODUPKEY dedup, year(datepart()) pre-2003 filter, array enc1-enc28/type1-type28 flat-file with FIRST./LAST./RETAIN, then INPT/EMERG array subsets and PROC CONTENTS. Analysis unchanged; the external libname '\\\\Mac\\Home\\Desktop\\EPI5143 work folder\\data' was repointed to the bundle dir and a 15-row mock nencounter (EncWID, EncStartDtm, EncPatWID, EncVisitTypeCd) supplied via autoexec to satisfy the column shape the steps read."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_encounter_count_freq",
+  "source_file": "Quiz6code.sas",
+  "source_blob_sha": "99413252642b0873d3b9c194e282530552364e85",
+  "source_commit": "8afa4800496f8718a003efe78cca9d3ff8217884",
+  "tier": "mock_data",
+  "notes": "Encounter-count + frequency tabulation from Quiz6code.sas (the student's Question d). Rebuilds flatpt via their flat-filing pipeline, then the Qd DATA step counting non-missing enc1-enc28 with DIM() and a sum statement, and PROC FREQ ORDER=FREQ on the encounters count. Analysis unchanged; external libname repointed to bundle dir, 15-row mock nencounter supplied via autoexec."
+}

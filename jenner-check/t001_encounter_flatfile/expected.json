@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-17T22:11:45Z",
+  "_captured_run_id": "r_019ed7a2ab8878f3a121830c4b76af43",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote epi5143.nencounter (15 rows, 4 columns).",
+    "Wrote new (13 rows, 5 columns).",
+    "Wrote flatpt (6 rows, 57 columns).",
+    "Wrote emergency (2 rows, 58 columns).",
+    "PROC CONTENTS completed: 6 observations, 57 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

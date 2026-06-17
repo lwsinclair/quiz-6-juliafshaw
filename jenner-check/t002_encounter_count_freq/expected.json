@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T22:12:07Z",
+  "_captured_run_id": "r_019ed7a3010a71419a8533384c9a1600",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote flatpt (6 rows, 57 columns).",
+    "DATA Qd",
+    "PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

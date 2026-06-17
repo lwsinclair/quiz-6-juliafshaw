@@ -1,0 +1,8 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+encounters    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+2                     3     50.00            3        50.00
+3                     2     33.33            5        83.33
+1                     1     16.67            6       100.00

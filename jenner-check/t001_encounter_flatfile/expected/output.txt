@@ -1,0 +1,91 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: epi5143.nencounter
+Observations:  15
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable        Type    Len  Format       Label
+---  --------------  ----  -----  -----------  -----
+  1  EncPatWID        Num      8               
+  2  EncStartDtm      Num      8  DATETIME20.  
+  3  EncVisitTypeCd  Char      5               
+  4  EncWID           Num      8               
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: flatpt
+Observations:  6
+Variables:     57
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format    Label
+---  ---------  ----  -----  --------  -----
+  1  enc1        Num      8            
+  2  enc10       Num      8            
+  3  enc11       Num      8            
+  4  enc12       Num      8            
+  5  enc13       Num      8            
+  6  enc14       Num      8            
+  7  enc15       Num      8            
+  8  enc16       Num      8            
+  9  enc17       Num      8            
+ 10  enc18       Num      8            
+ 11  enc19       Num      8            
+ 12  enc2        Num      8            
+ 13  enc20       Num      8            
+ 14  enc21       Num      8            
+ 15  enc22       Num      8            
+ 16  enc23       Num      8            
+ 17  enc24       Num      8            
+ 18  enc25       Num      8            
+ 19  enc26       Num      8            
+ 20  enc27       Num      8            
+ 21  enc28       Num      8            
+ 22  enc3        Num      8            
+ 23  enc4        Num      8            
+ 24  enc5        Num      8            
+ 25  enc6        Num      8            
+ 26  enc7        Num      8            
+ 27  enc8        Num      8            
+ 28  enc9        Num      8            
+ 29  EncPatWID   Num      8  BEST12.1  
+ 30  type1      Char    200            
+ 31  type10     Char    200            
+ 32  type11     Char    200            
+ 33  type12     Char    200            
+ 34  type13     Char    200            
+ 35  type14     Char    200            
+ 36  type15     Char    200            
+ 37  type16     Char    200            
+ 38  type17     Char    200            
+ 39  type18     Char    200            
+ 40  type19     Char    200            
+ 41  type2      Char    200            
+ 42  type20     Char    200            
+ 43  type21     Char    200            
+ 44  type22     Char    200            
+ 45  type23     Char    200            
+ 46  type24     Char    200            
+ 47  type25     Char    200            
+ 48  type26     Char    200            
+ 49  type27     Char    200            
+ 50  type28     Char    200            
+ 51  type3      Char    200            
+ 52  type4      Char    200            
+ 53  type5      Char    200            
+ 54  type6      Char    200            
+ 55  type7      Char    200            
+ 56  type8      Char    200            
+ 57  type9      Char    200            
+
+-------------------------------------------------------------------------------
+
